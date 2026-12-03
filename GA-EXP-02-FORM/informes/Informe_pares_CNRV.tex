@@ -1,0 +1,105 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[margin=1.7cm]{geometry}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{ragged2e}
+
+\definecolor{azul}{HTML}{1F3864}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize UTEQ -- Ingeniería de Requerimientos (ISR-401)}
+\fancyhead[R]{\footnotesize Evaluación de pares -- GA-EXP-02}
+\fancyfoot[C]{\footnotesize Página \thepage\ de \pageref{LastPage}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries\color{azul} Informe de Evaluación de Pares -- Exposición ISR-401}\\[2pt]
+{\large GA-EXP-02 -- Ingeniería de Requerimientos}\\[2pt]
+{\small Facultad de Ciencias de la Computación -- Carrera de Software}
+\end{center}
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.0cm} X@{}}
+\toprule
+Evaluador & Roselyn Andreina Sánchez Centeno \\
+Equipo del evaluador & SUM (GA-SUM-02) \\
+Equipo evaluado & CNRV \\
+Actividad & GA-SUM-02 (EXP-1) \\
+Fecha & 2 de diciembre de 2026 \\
+Tema de la exposición & Herramientas automatizadas de apoyo a la Ingeniería de Requisitos (Jira + ChatGPT) \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+{\large\bfseries\color{azul} 1. Registro de indicadores observados}
+
+\small
+\begin{longtable}{@{}p{0.5cm} >{\raggedright\arraybackslash}p{2.9cm} p{1.0cm} >{\raggedright\arraybackslash}p{12.3cm}@{}}
+\toprule
+\textbf{D} & \textbf{Criterio} & \textbf{Nivel} & \textbf{Evidencia concreta observada} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{D} & \textbf{Criterio} & \textbf{Nivel} & \textbf{Evidencia concreta observada} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+
+D1 & Cumplimiento de la guía & 2 &
+El material cubre las dos herramientas (ChatGPT y Jira), la comparación, la recomendación y la demostración sobre NEXORA. No contiene un bloque de dos técnicas de elicitación con pasos, ventajas, limitaciones y cuándo usarlas: la entrevista aparece solo como insumo de la demostración. Falta más de un punto de la guía. \\
+\addlinespace
+
+D2 & Fundamentación conceptual & 4 &
+Usa con precisión «elicitación», «gestión de requisitos», «trazabilidad», «reproducibilidad» y «alucinación». Distingue que Jira no obtiene requisitos, solo los gestiona, y que la salida de la IA necesita verificación humana. Las afirmaciones sobre las herramientas son correctas y coherentes con IREB y Wiegers y Beatty, aunque no se citen en el texto. \\
+\addlinespace
+
+D3 & Desarrollo técnico & 3 &
+Compara ChatGPT y Jira con seis criterios: actividad de IR, madurez, costo, curva de aprendizaje, tratamiento de datos y riesgo. Sin embargo, el documento no incluye la tabla con los datos ni la fuente de cada celda; solo presenta la conclusión de la comparación. \\
+\addlinespace
+
+D4 & Análisis y recomendación & 4 &
+Recomienda ChatGPT con verificación humana más una hoja de cálculo para NEXORA, con dos razones del contexto: el equipo es de dos personas y administra diez requisitos. Reconoce limitaciones de Jira (interfaz, estado «Finalizada», cuentas) y de la IA (alucinaciones, reproducibilidad). \\
+\addlinespace
+
+D5 & Comunicación oral y visual & 3 &
+Los cuatro integrantes presentan un bloque técnico y participan en la demostración (tabla de bloques y rondas 1 a 4). El material no registra la duración real, la legibilidad de las diapositivas ni las respuestas del turno de preguntas; el nivel es provisional hasta confirmar esos indicadores en la observación directa. \\
+\addlinespace
+
+D6 & Fuentes y créditos & 1 &
+No hay referencias visibles en el documento. El dato de «238 estudios» y los porcentajes 66,8\,\%, 63,4\,\% y 57,1\,\% no tienen fuente; tampoco se atribuyen las capturas con herramienta, versión y fecha. \\
+
+\end{longtable}
+\normalsize
+
+{\large\bfseries\color{azul} 2. Nota sugerida}
+
+\begin{center}
+$\text{Nota} = \dfrac{10(2)+20(4)+15(3)+20(4)+25(3)+10(1)}{4}\times\dfrac{10}{100}
+= \dfrac{310}{4}\times 0{,}1 = 7{,}75 \approx \mathbf{7{,}8}/10$
+\end{center}
+
+{\large\bfseries\color{azul} 3. Retroalimentación constructiva}
+
+\textbf{Punto fuerte.} La demostración del ciclo completo sobre Nexora-01: notas anonimizadas, requisitos candidatos con ChatGPT, verificación de cada requisito contra la entrevista y registro en Jira con prioridad, estado y trazabilidad. La comparación entre la corrida del 30/11 (10 requisitos) y la ejecución en vivo (17) es una evidencia útil de reproducibilidad.
+
+\vspace{4pt}
+\textbf{Aspecto a mejorar.} Incorporar un bloque explícito de dos técnicas de elicitación, por ejemplo entrevista y observación, con pasos, ventajas, limitaciones y cuándo usarlas. Además, citar en la diapositiva la fuente del dato de los 238 estudios y de los porcentajes, y atribuir cada captura con herramienta, versión y fecha.
+
+\end{document}

@@ -1,0 +1,43 @@
+INFORME DE EVALUACIÓN DE PARES — EXPOSICIÓN ISR-401
+GA-EXP-02 — Ingeniería de Requerimientos
+Facultad de Ciencias de la Computación — Carrera de Software
+
+1. IDENTIFICACIÓN
+
+Evaluador: Roselyn Andreina Sánchez Centeno
+Equipo del evaluador: SUM (GA-SUM-02)
+Equipo evaluado: Grupo 4: GNV (José Ignacio Gilces Carranza y Jonathan Javier Rivera Suárez)
+Actividad: GA-SUM-02 (EXP-1)
+Fecha: 2 de diciembre de 2026
+Tema de la exposición: Técnicas de Elicitación y Herramientas Automatizadas de Apoyo a la IR (Aplicación al Proyecto Fin de Curso: Sistema PVIA)
+
+2. REGISTRO DE INDICADORES OBSERVADOS
+
+D1 — Cumplimiento de la guía | Nivel: 4
+Las diapositivas 1 a 11 cubren todos los componentes: dos técnicas (entrevista semiestructurada y observación directa), dos herramientas (ReqView Desktop v2.22.5 y Gemini Web), tabla comparativa, recomendación para el PFC PVIA y demostración en vivo sobre un acta real anonimizada.
+
+D2 — Fundamentación conceptual | Nivel: 4
+Diferencian conocimiento explícito y tácito según IREB CPRE v3.3.0, delimitan la frontera del sistema, formulan requisitos funcionales y no funcionales cuantificados (RNF-01 con umbral de ≤ 2,0 s en percentil 95) y estructuran especificaciones StRS y SRS conforme a ISO 29148 (diapositivas 2 a 4 y 8).
+
+D3 — Desarrollo técnico | Nivel: 4
+En la diapositiva 6 contrastan ReqView y Gemini con cinco criterios explícitos: fase de IR, trazabilidad bidireccional y estándar ReqIF, madurez tecnológica, privacidad bajo LOPDP y curva de aprendizaje/costo. En la demostración y en la diapositiva 8 muestran la auditoría humana de un fragmento real (ACTA-ELI-CAJ-01, CAJ-02 y ADM-01), corrigiendo una sustitución propuesta por la IA según la regla de negocio RE-02.
+
+D4 — Análisis y recomendación | Nivel: 4
+En la diapositiva 9 justifican la combinación híbrida con dos razones del contexto de PVIA: el vocabulario eléctrico tácito del mostrador (automático, vela, taipe, boquilla) y la trazabilidad frente al sistema contable externo (EXT-02). Identifican el riesgo de alucinaciones y fuga de datos, y lo mitigan con anonimización previa (LOPDP) y cotejo manual contra las actas originales.
+
+D5 — Comunicación oral y visual | Nivel: 4
+La exposición se desarrolló con fluidez, sin lectura textual de las láminas y con participación equilibrada de ambos integrantes durante 26 minutos. Las diapositivas en formato Beamer 16:9 fueron legibles y respondieron con precisión las preguntas sobre la matriz de trazabilidad en ReqView y la validación humana.
+
+D6 — Fuentes y créditos | Nivel: 4
+Cada captura (diapositivas 4, 5 y 8) incluye pie de figura con herramienta, versión exacta (ReqView Desktop v2.22.5 y Gemini Web) y fecha (02/12/2026). La diapositiva 10 presenta la declaración de uso de IA y la 11 incluye ocho referencias verificables en formato IEEE (ISO 29148, IREB 2026, Pohl 2025, Wiegers y Beatty, Cheng et al. 2026, Siddeshwar et al. 2024, LOPDP y ACM).
+
+3. NOTA SUGERIDA
+
+Nota = (10×4 + 20×4 + 15×4 + 20×4 + 25×4 + 10×4) / 4 × 10/100
+     = 400 / 4 × 0,1 = 10,0/10
+
+4. RETROALIMENTACIÓN CONSTRUCTIVA
+
+Punto fuerte: La integración de Gemini para la extracción preliminar y de ReqView Desktop v2.22.5 para la verificación y la trazabilidad bidireccional con plantillas ISO 29148 (StRS y SRS). La demostración evidencia cómo detectaron y corrigieron una alucinación de la IA frente a la regla de negocio RE-02 del proyecto PVIA.
+
+Aspecto a mejorar: Incorporar en ReqView un tercer documento enlazado de casos de prueba para verificar formalmente el requisito de rendimiento RNF-01 (≤ 2,0 s) y presentar las métricas de cobertura junto a la matriz RTM.
